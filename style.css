@@ -1,0 +1,598 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #2d2d2d;
+    background: #f8f9fa;
+}
+
+/* --- my purple lol --- */
+:root {
+    --main-purple: rgb(135, 14, 156);
+    --dark-purple: rgb(100, 10, 120);
+    --light-purple: rgb(200, 150, 220);
+}
+
+/* ============================================
+   NAVBAR
+   ============================================ */
+nav {
+    background: #fff;
+    padding: 18px 0;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.nav-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--main-purple);
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-decoration: none;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+}
+
+.nav-menu a {
+    color: #444;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    position: relative;
+    transition: color 0.25s;
+}
+
+.nav-menu a:hover {
+    color: var(--main-purple);
+}
+
+/* little underline hover effect */
+.nav-menu a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--main-purple);
+    transition: width 0.25s;
+}
+
+.nav-menu a:hover::after {
+    width: 100%;
+}
+
+/* hamburger icon - hidden on desktop */
+.burger {
+    display: none;
+    font-size: 22px;
+    color: var(--main-purple);
+    cursor: pointer;
+}
+
+/* ============================================
+   HERO SECTION
+   ============================================ */
+.hero {
+    /* gradient over a background image. looked better than plain color */
+    background: linear-gradient(135deg, rgba(135, 14, 156, 0.88), rgba(75, 0, 130, 0.88)), 
+                url('PICS/SAVE_20240825_221959.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    margin-bottom: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    animation: popDown 0.8s ease;
+}
+
+.hero-text p {
+    font-size: 19px;
+    max-width: 550px;
+    margin: 0 auto 28px;
+    opacity: 0.95;
+    animation: popUp 0.8s ease 0.2s both;
+}
+
+.btn-main {
+    display: inline-block;
+    padding: 14px 38px;
+    background: #fff;
+    color: var(--main-purple);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: all 0.3s;
+    border: 2px solid #fff;
+    animation: popUp 0.8s ease 0.4s both;
+}
+
+.btn-main:hover {
+    background: transparent;
+    color: #fff;
+}
+
+/* ============================================
+   SHOP / PRODUCTS
+   ============================================ */
+.shop {
+    padding: 80px 20px;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-size: 38px;
+    color: var(--main-purple);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.section-header p {
+    color: #777;
+    margin-top: 8px;
+}
+
+/* the grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 28px;
+}
+
+/* individual product card */
+.card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 35px rgba(0,0,0,0.13);
+}
+
+.img-box {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.card:hover .img-box img {
+    transform: scale(1.05);
+}
+
+.card-info {
+    padding: 18px;
+    text-align: center;
+}
+
+.card-info h3 {
+    font-size: 17px;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+/* little tags like "New" or "Bestseller" */
+.tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: 8px;
+    background: var(--main-purple);
+    color: #fff;
+}
+
+.tag.new {
+    background: #27ae60;
+}
+
+.tag.sale {
+    background: #e74c3c;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--main-purple);
+    margin-bottom: 14px;
+}
+
+.cart-btn {
+    padding: 10px 26px;
+    background: var(--main-purple);
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.25s;
+}
+
+.cart-btn:hover {
+    background: var(--dark-purple);
+}
+
+/* ============================================
+   ABOUT
+   ============================================ */
+.about {
+    background: #fff;
+    padding: 80px 20px;
+}
+
+.about-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-pic img {
+    width: 100%;
+    border-radius: 14px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.1);
+}
+
+.about-story h2 {
+    font-size: 38px;
+    color: var(--main-purple);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 20px;
+}
+
+.about-story p {
+    color: #555;
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+.perks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.perk {
+    color: #444;
+    font-size: 15px;
+}
+
+.perk i {
+    color: var(--main-purple);
+    margin-right: 8px;
+}
+
+/* ============================================
+   FAQ
+   ============================================ */
+.faq {
+    padding: 80px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq h2 {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 45px;
+    color: var(--main-purple);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.faq-box {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.faq-item {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    overflow: hidden;
+}
+
+.q {
+    width: 100%;
+    padding: 20px 24px;
+    background: none;
+    border: none;
+    text-align: left;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #333;
+}
+
+.q i {
+    color: var(--main-purple);
+    transition: transform 0.3s;
+}
+
+.a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, padding 0.35s;
+    padding: 0 24px;
+}
+
+.a p {
+    color: #666;
+    padding-bottom: 20px;
+}
+
+/* when open */
+.faq-item.open .a {
+    max-height: 250px;
+}
+
+.faq-item.open .q i {
+    transform: rotate(180deg);
+}
+
+/* ============================================
+   NEWSLETTER / JOIN
+   ============================================ */
+.join {
+    background: linear-gradient(135deg, var(--main-purple), rgb(75, 0, 130));
+    padding: 70px 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.join-inner h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.join-inner p {
+    opacity: 0.9;
+    margin-bottom: 28px;
+}
+
+.join form {
+    display: inline-flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.join input {
+    padding: 14px 22px;
+    width: 300px;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    outline: none;
+}
+
+.join button {
+    padding: 14px 28px;
+    background: #fff;
+    color: var(--main-purple);
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.25s;
+}
+
+.join button:hover {
+    background: #f0e6f5;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+    background: #151525;
+    color: #ccc;
+    padding: 60px 20px 20px;
+}
+
+.foot-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.foot-col h3 {
+    font-size: 24px;
+    margin-bottom: 18px;
+    color: #fff;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.foot-col h4 {
+    font-size: 18px;
+    margin-bottom: 18px;
+    color: var(--light-purple);
+}
+
+.foot-col p {
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.foot-col ul {
+    list-style: none;
+}
+
+.foot-col ul li {
+    padding: 7px 0;
+    font-size: 15px;
+}
+
+.foot-col ul li a {
+    color: #bbb;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.foot-col ul li a:hover {
+    color: #fff;
+}
+
+.foot-col ul li i {
+    margin-right: 10px;
+    color: var(--light-purple);
+    width: 18px;
+}
+
+/* social icons */
+.social {
+    margin-top: 20px;
+}
+
+.social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    border-radius: 50%;
+    margin-right: 10px;
+    text-decoration: none;
+    transition: background 0.25s;
+}
+
+.social a:hover {
+    background: var(--main-purple);
+}
+
+.foot-bottom {
+    text-align: center;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    font-size: 14px;
+    color: #888;
+}
+
+/* ============================================
+   KEYFRAMES (animations)
+   ============================================ */
+@keyframes popDown {
+    from { opacity: 0; transform: translateY(-25px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popUp {
+    from { opacity: 0; transform: translateY(25px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ============================================
+   RESPONSIVE (mobile stuff)
+   ============================================ */
+@media (max-width: 768px) {
+    .burger {
+        display: block;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 68px;
+        right: -100%;
+        width: 65%;
+        height: calc(100vh - 68px);
+        background: #fff;
+        flex-direction: column;
+        padding: 35px 0 0 35px;
+        box-shadow: -4px 0 15px rgba(0,0,0,0.1);
+        transition: right 0.3s ease;
+    }
+
+    .nav-menu.show {
+        right: 0;
+    }
+
+    .hero-text h1 {
+        font-size: 42px;
+    }
+
+    .about-wrap {
+        grid-template-columns: 1fr;
+    }
+
+    .perks {
+        grid-template-columns: 1fr;
+    }
+
+    .join input {
+        width: 100%;
+    }
+}
+
+/* tiny screens */
+@media (max-width: 400px) {
+    .hero-text h1 {
+        font-size: 34px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

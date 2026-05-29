@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mars Apparels | Premium Clothing</title>
+    <!-- yeah i know the title says AdireSquare in the old one but mars apparels is the vibe now -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <!-- took me forever to get this sticky thing working lol -->
+    <nav>
+        <div class="nav-wrap">
+            <a href="#" class="logo">Mars Apparels</a>
+            
+            <!-- hamburger for mobile -->
+            <span class="burger" id="burgerBtn">
+                <i class="fas fa-bars"></i>
+            </span>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <!-- used one of my best pics as bg here. hopefully it loads fast -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h1>Elevate Your Style</h1>
+            <p>Look good, feel good. We make clothes that speak before you do.</p>
+            <a href="#products" class="btn-main">Shop the Drop</a>
+        </div>
+    </section>
+
+    <!-- ===== PRODUCTS ===== -->
+    <!-- all 21 pics used. yes TWENTY ONE. my storage is crying -->
+    <section class="shop" id="products">
+        <div class="section-header">
+            <h2>Our Collection</h2>
+            <p>Hand-picked pieces just for you</p>
+        </div>
+
+        <div class="grid">
+            <!-- row 1 -->
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221132.jpg" alt="fly outfit" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Classic Adire Set</h3>
+                    <span class="tag">Bestseller</span>
+                    <p class="price">&#8358;25,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221203.jpg" alt="drip" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Premium Native Wear</h3>
+                    <p class="price">&#8358;30,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221211.jpg" alt="clean fit" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Elegant Two-Piece</h3>
+                    <span class="tag new">New</span>
+                    <p class="price">&#8358;22,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221220.jpg" alt="fresh" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Modern Traditional</h3>
+                    <p class="price">&#8358;28,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221233.jpg" alt="agbada things" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Royal Blue Agbada</h3>
+                    <span class="tag">Bestseller</span>
+                    <p class="price">&#8358;45,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221241.jpg" alt="kaftan" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Signature Kaftan</h3>
+                    <p class="price">&#8358;20,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221249.jpg" alt="senator vibes" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Executive Senator</h3>
+                    <p class="price">&#8358;35,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221322.jpg" alt="combo" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Casual Combo</h3>
+                    <span class="tag sale">-15%</span>
+                    <p class="price">&#8358;18,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221614.jpg" alt="grand" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Grand Outfit</h3>
+                    <p class="price">&#8358;40,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221629.jpg" alt="cultural" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Cultural Pride Set</h3>
+                    <p class="price">&#8358;32,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221642.jpg" alt="designer" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Designer Fit</h3>
+                    <p class="price">&#8358;27,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221656.jpg" alt="luxury" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Luxury Attire</h3>
+                    <span class="tag">Premium</span>
+                    <p class="price">&#8358;50,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221707.jpg" alt="weekend" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Weekend Special</h3>
+                    <span class="tag sale">-20%</span>
+                    <p class="price">&#8358;15,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221734.jpg" alt="festival" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Festival Wear</h3>
+                    <p class="price">&#8358;38,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221742.jpg" alt="boss" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Boss Man Collection</h3>
+                    <p class="price">&#8358;42,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221800.jpg" alt="smart" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Smart Casual</h3>
+                    <p class="price">&#8358;24,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221815.jpg" alt="street" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Street Style</h3>
+                    <p class="price">&#8358;19,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_221959.jpg" alt="wedding" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Wedding Guest Set</h3>
+                    <span class="tag">Bestseller</span>
+                    <p class="price">&#8358;55,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="PICS/SAVE_20240825_222048.jpg" alt="ceremonial" loading="lazy">
+                </div>
+                <div class="card-info">
+                    <h3>Ceremonial Dress</h3>
+                    <p class="price">&#8358;48,000</p>
+                    <button class="cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <!-- my lecturer said i must add an about section so here it is -->
+    <section class="about" id="about">
+        <div class="about-wrap">
+            <div class="about-pic">
+                <img src="PICS/SAVE_20240825_221132.jpg" alt="about us">
+                <!-- used the first pic again cuz its fire -->
+            </div>
+            <div class="about-story">
+                <h2>About Mars Apparels</h2>
+                <p>So here's the thing. We started Mars Apparels because we were tired of going to the market and not finding quality native wear that actually fits right.</p>
+                <p>Every piece you see here? Handpicked fabrics. Real tailors. No shortcuts. We make clothes you can wear to a wedding, a naming ceremony, or even just to flex on the gram.</p>
+                <div class="perks">
+                    <div class="perk"><i class="fas fa-check-circle"></i> Premium Fabrics</div>
+                    <div class="perk"><i class="fas fa-check-circle"></i> Handcrafted</div>
+                    <div class="perk"><i class="fas fa-check-circle"></i> Nationwide Delivery</div>
+                    <div class="perk"><i class="fas fa-check-circle"></i> Custom Sizes</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <!-- people always ask the same things so lets just answer them here -->
+    <section class="faq" id="faq">
+        <h2>Questions? We Got Answers.</h2>
+        <div class="faq-box">
+            <div class="faq-item">
+                <button class="q">How do I place an order? <i class="fas fa-chevron-down"></i></button>
+                <div class="a">
+                    <p>Easy. Pick what you like, hit "Add to Cart", and slide into our DMs or WhatsApp to complete your order. We're working on a full checkout soon.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="q">Do you do custom tailoring? <i class="fas fa-chevron-down"></i></button>
+                <div class="a">
+                    <p>Of course! Send us your measurements and we'll make it fit like a glove. Or come for a fitting if you're in Lagos.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="q">How long does delivery take? <i class="fas fa-chevron-down"></i></button>
+                <div class="a">
+                    <p>Usually 3-5 days within Nigeria. If you're outside Naij, hit us up and we'll figure it out.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="q">What if it doesn't fit? <i class="fas fa-chevron-down"></i></button>
+                <div class="a">
+                    <p>Return it within 7 days (unworn tho pls) and we'll swap it or refund you. No stress.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="join">
+        <div class="join-inner">
+            <h2>Join the Mars Fam</h2>
+            <p>Get first dibs on new drops and secret sales. No spam, we promise.</p>
+            <form onsubmit="event.preventDefault(); alert('Thanks for subscribing!');">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="contact">
+        <div class="foot-wrap">
+            <div class="foot-col">
+                <h3>Mars Apparels</h3>
+                <p>Style that speaks. Clothes that matter. Based in Lagos, shipping everywhere.</p>
+                <div class="social">
+                    <a href="#" title="facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" title="instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="twitter"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" title="whatsapp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="foot-col">
+                <h4>Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Shop</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="foot-col">
+                <h4>Reach Us</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +234 801 234 5678</li>
+                    <li><i class="fas fa-envelope"></i> hello@marsapparels.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</li>
+                </ul>
+            </div>
+        </div>
+        <div class="foot-bottom">
+            <p>Made by Josh &middot; &copy; 2024 Mars Apparels</p>
+        </div>
+    </footer>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script>
+        // mobile menu toggle
+        const burger = document.getElementById('burgerBtn');
+        const menu = document.getElementById('navMenu');
+        
+        burger.addEventListener('click', () => {
+            menu.classList.toggle('show');
+        });
+
+        // faq accordion logic
+        document.querySelectorAll('.q').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const parent = btn.parentElement;
+                parent.classList.toggle('open');
+            });
+        });
+
+        // smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                    menu.classList.remove('show');
+                }
+            });
+        });
+
+    </script>
+
+</body>
+</html>
